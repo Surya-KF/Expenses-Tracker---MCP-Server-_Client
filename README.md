@@ -217,17 +217,12 @@ await client.call_tool("get_expense_summary", {
 MCP/
 ├── server.py              # FastMCP 2.0 server with expense tools
 ├── client.py              # Streamlit chat interface with LangGraph agent
-├── server_working.py      # Simplified server version for testing
-├── categories.json        # Expense categories and subcategories
-├── pyproject.toml         # Python dependencies and project metadata
 ├── uv.lock               # Dependency lock file
-├── quick_test.py         # Direct MCP server testing script
-├── debug_*.py            # Various debugging and testing utilities
-├── view_database.py      # Database inspection utility
 ├── data/
 │   ├── expenses.db       # SQLite database with expenses
 │   └── categories.json   # Category definitions
-└── README.md            # This documentation
+├── pyproject.toml         # Python dependencies and project metadata
+└── README.md            
 ```
 
 ## 🔧 Configuration
@@ -290,17 +285,6 @@ python server.py --debug
 streamlit run client.py --server.port 8502
 ```
 
-### Testing Mode
-```bash
-# Test MCP server directly
-python quick_test.py
-
-# View database contents
-python view_database.py
-
-# Test specific functionality
-python debug_client.py
-```
 
 ## 🔍 MCP Server Endpoints
 
@@ -465,20 +449,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - ✅ **Dynamic Date Calculations** - Smart date range handling
 - ✅ **Currency Support** - Native Indian Rupees (₹) formatting
 
-## 🔮 Future Enhancements
-
-- [ ] Receipt photo OCR with Google Vision API
-- [ ] Budget planning and spending alerts
-- [ ] Export to CSV/Excel formats
-- [ ] Multiple currency support (USD, EUR, etc.)
-- [ ] Expense sharing and splitting features
-- [ ] Mobile-responsive PWA interface
-- [ ] Bank account integration via APIs
-- [ ] Advanced analytics with charts and trends
-- [ ] Voice input for hands-free expense entry
-- [ ] Recurring expense tracking
-- [ ] Expense approval workflows
-- [ ] Multi-user support with authentication
 
 ## 🏆 Technical Achievements
 
@@ -492,4 +462,3 @@ This project demonstrates:
 
 ---
 
-**Happy expense tracking with AI! 💰🤖📊**
