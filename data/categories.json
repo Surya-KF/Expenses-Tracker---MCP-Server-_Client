@@ -1,0 +1,93 @@
+{
+  "categories": {
+    "food": {
+      "name": "Food & Dining",
+      "subcategories": [
+        "groceries",
+        "restaurants",
+        "fast_food",
+        "coffee",
+        "takeout",
+        "breakfast",
+        "lunch",
+        "dinner",
+        "snacks",
+        
+        "fruits_vegetables"
+      ]
+    },
+    "transport": {
+      "name": "Transportation",
+      "subcategories": [
+        "fuel",
+        "public_transport",
+        "taxi",
+        "parking",
+        "maintenance",
+        "tolls"
+      ]
+    },
+    "shopping": {
+      "name": "Shopping",
+      "subcategories": [
+        "clothing",
+        "electronics",
+        "books",
+        "gifts",
+        "household",
+        "personal_care"
+      ]
+    },
+    "utilities": {
+      "name": "Utilities & Bills",
+      "subcategories": [
+        "electricity",
+        "water",
+        "internet",
+        "mobile",
+        "insurance",
+        "rent"
+      ]
+    },
+    "entertainment": {
+      "name": "Entertainment",
+      "subcategories": [
+        "movies",
+        "games",
+        "sports",
+        "concerts",
+        "subscriptions",
+        "hobbies"
+      ]
+    },
+    "healthcare": {
+      "name": "Healthcare",
+      "subcategories": [
+        "medical",
+        "pharmacy",
+        "dental",
+        "fitness",
+        "insurance"
+      ]
+    },
+    "education": {
+      "name": "Education",
+      "subcategories": [
+        "courses",
+        "books",
+        "supplies",
+        "tuition",
+        "certification"
+      ]
+    },
+    "other": {
+      "name": "Other",
+      "subcategories": [
+        "miscellaneous",
+        "donations",
+        "fees",
+        "taxes"
+      ]
+    }
+  }
+}
